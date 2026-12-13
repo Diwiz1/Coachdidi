@@ -22,7 +22,7 @@ export default function BreathePage() {
             <h1 data-reveal="mask" className="mt-5 text-5xl sm:text-6xl lg:text-7xl">
               <span className="mask-line"><span>The BREATHE <em>Summit</em></span></span>
             </h1>
-            <p data-reveal className="hand mt-3 text-3xl text-gold">breathe, reset, grow</p>
+            <p data-reveal className="aside mt-3 text-2xl text-gold">breathe, reset, grow</p>
             <p data-reveal className="mt-6 max-w-xl text-lg text-ink-soft">
               BREATHE is an annual emotional wellness summit, established by Coach Diddi in 2022 to encourage practical conversations about emotional well-being and healthier workplaces. Each November it brings leaders, clinicians, public servants and professionals together in Abuja for a day of honest talks, panels and tools they can use.
             </p>
@@ -43,7 +43,7 @@ export default function BreathePage() {
       <Fade from={tone.navy} to={tone.mist} />
       <section className="py-20 text-center lg:py-28">
         <div className="mx-auto max-w-2xl px-4">
-          <p data-reveal className="hand text-3xl text-signal">see you in November</p>
+          <p data-reveal className="aside text-2xl text-signal">see you in November</p>
           <h2 data-reveal className="mt-3 text-4xl sm:text-5xl">Be part of BREATHE 2027</h2>
           <p data-reveal className="mx-auto mt-5 max-w-lg text-lg text-ink-soft">
             Register your interest, sponsor a session or bring your team. We&apos;ll share dates and the theme as soon as they&apos;re confirmed.

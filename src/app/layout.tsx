@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Allura, Caveat, DM_Serif_Display, Plus_Jakarta_Sans } from "next/font/google";
+import { Bodoni_Moda, Mrs_Saint_Delafield, Reenie_Beanie, Schibsted_Grotesk } from "next/font/google";
 import { CartProvider } from "@/components/cart";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
@@ -9,14 +9,14 @@ import { WhatsAppButton } from "@/components/whatsapp-button";
 import { siteUrl } from "@/lib/site-url";
 import "./globals.css";
 
-// Headlines: DM Serif Display, elegant high-contrast serif.
-const heading = DM_Serif_Display({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--font-dmserif", display: "swap" });
-// Body and interface: Plus Jakarta Sans, clean and warm.
-const body = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta", display: "swap" });
-// Handwritten notes, like annotations in her own hand.
-const hand = Caveat({ subsets: ["latin"], weight: ["500", "700"], variable: "--font-caveat", display: "swap" });
+// Headlines: Bodoni Moda, a magazine Didone (the Forbes and Vogue cover feel), with optical sizing.
+const heading = Bodoni_Moda({ subsets: ["latin"], style: ["normal", "italic"], axes: ["opsz"], variable: "--font-bodoni", display: "swap" });
+// Body and interface: Schibsted Grotesk, a newspaper grotesk with more character than the usual SaaS sans.
+const body = Schibsted_Grotesk({ subsets: ["latin"], variable: "--font-schibsted", display: "swap" });
+// Felt-pen handwriting, used sparingly (hero and book only).
+const hand = Reenie_Beanie({ subsets: ["latin"], weight: "400", variable: "--font-reenie", display: "swap" });
 // Her signature.
-const script = Allura({ subsets: ["latin"], weight: "400", variable: "--font-allura", display: "swap" });
+const script = Mrs_Saint_Delafield({ subsets: ["latin"], weight: "400", variable: "--font-delafield", display: "swap" });
 
 export const metadata: Metadata = {
   // Set NEXT_PUBLIC_SITE_URL=https://www.coachingwithdiddi.com in Vercel once the domain points here.

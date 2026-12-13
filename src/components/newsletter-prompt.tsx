@@ -104,12 +104,12 @@ export function NewsletterPrompt() {
               >
                 <CloseButton onClick={closeNewsletter} dark />
                 <div className="relative hidden min-h-[22rem] sm:block">
-                  <Image src="/img/portrait-pink.webp" alt="Coach Diddi smiling, her hand at her chin" fill sizes="22rem" className="object-cover object-top" />
+                  <Image src="/img/portrait-pink.webp" alt="Coach Diddi smiling, her hand at her chin" fill sizes="22rem" loading="eager" className="object-cover object-top" />
                   <div className="absolute inset-0 bg-gradient-to-t from-n950/60 via-transparent to-transparent" />
                   <p className="signature absolute bottom-4 left-5 rotate-[-6deg] text-6xl text-gold" aria-hidden>Diddi</p>
                 </div>
                 <div className="p-7 sm:p-9">
-                  <p className="hand text-2xl text-[#a42a21]">hello, welcome!</p>
+                  <p className="aside text-xl text-[#a42a21]">hello, welcome!</p>
                   <h2 className="mt-1 text-3xl leading-tight sm:text-4xl">
                     Get <span className="italic text-[#a42a21]">My Mind and Me</span> in your inbox
                   </h2>

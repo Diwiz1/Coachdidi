@@ -66,12 +66,12 @@
   --color-claret: #c8372d;
   --color-red: #c8372d;
 
-  --font-heading: var(--font-dmserif), Georgia, serif;
-  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-dmserif), Georgia, serif;
-  --font-hand: var(--font-caveat), cursive;
-  --font-signature: var(--font-allura), cursive;
+  --font-heading: var(--font-bodoni), "Bodoni 72", Didot, Georgia, serif;
+  --font-display: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-bodoni), "Bodoni 72", Didot, Georgia, serif;
+  --font-hand: var(--font-reenie), cursive;
+  --font-signature: var(--font-delafield), cursive;
   --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
 }
 
@@ -94,16 +94,16 @@
   h2,
   h3 {
     font-family: var(--font-heading);
-    font-weight: 400;
-    line-height: 1.04;
-    letter-spacing: -0.01em;
+    font-weight: 500;
+    font-optical-sizing: auto;
+    line-height: 1.02;
+    letter-spacing: -0.02em;
     text-wrap: balance;
   }
 
-  /* Emphasised words in headlines become signal red rather than italic. */
+  /* Emphasised words in headlines: Bodoni italic, same colour, like a magazine cover line. */
   :is(h1, h2, h3) :is(.italic, em) {
     font-style: italic;
-    color: var(--color-signal);
   }
 
   h3:is(.text-base, .text-lg, .text-sm, .text-xl) {
@@ -118,7 +118,7 @@
 
 /* font-medium on headlines from shared components still reads heavy */
 :is(h1, h2, h3).font-medium {
-  font-weight: 400;
+  font-weight: 500;
 }
 
 ::selection {
@@ -386,9 +386,11 @@
 
 
 /* ───────── Handwriting ───────── */
-.hand { font-family: var(--font-hand); font-weight: 500; letter-spacing: 0; line-height: 1.1; }
+.hand { font-family: var(--font-hand); font-weight: 400; font-size-adjust: 0.42; letter-spacing: 0.01em; line-height: 1; }
+/* Short italic line under a heading, like a magazine standfirst */
+.aside { font-family: var(--font-heading); font-style: italic; font-weight: 400; letter-spacing: -0.01em; line-height: 1.2; }
 .signature { font-family: var(--font-signature); font-weight: 400; letter-spacing: 0; line-height: 1; }
-.font-heading { font-family: var(--font-heading); font-weight: 400; }
+.font-heading { font-family: var(--font-heading); font-weight: 500; }
 
 /* Hand-drawn arrows and underlines draw themselves once revealed */
 .js [data-reveal] .ink-draw path,

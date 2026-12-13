@@ -110,7 +110,7 @@ export function ServicePanels({ items, images }: { items: Service[]; images: str
               sizes="(min-width: 1024px) 50vw, 100vw"
               className={`object-cover object-top transition-transform duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)] ${open ? "scale-100" : "scale-110"}`}
             />
-            <div className={`absolute inset-0 transition-colors duration-700 ${open ? "bg-gradient-to-t from-n950 via-n950/60 to-n950/0" : "bg-n950/60"}`} />
+            <div className={`absolute inset-0 transition-colors duration-700 ${open ? "bg-[linear-gradient(to_top,#0b1530_0%,#0b1530f5_38%,#0b1530b8_58%,#0b153000_82%)]" : "bg-n950/70"}`} />
 
             <button
               type="button"
@@ -125,8 +125,8 @@ export function ServicePanels({ items, images }: { items: Service[]; images: str
 
             {/* Number + audience, always visible */}
             <div className="pointer-events-none absolute left-6 right-6 top-6 z-20 flex items-center justify-between text-sm lg:left-7 lg:top-7">
-              <span className="grid h-10 w-10 place-items-center rounded-full border border-white/30 backdrop-blur-sm">0{i + 1}</span>
-              <span className={`rounded-full bg-white/15 px-3 py-1 backdrop-blur-md transition-opacity duration-500 ${open ? "opacity-100" : "opacity-0"}`}>{s.audience}</span>
+              <span className="grid h-10 w-10 place-items-center rounded-full border border-white/30 bg-n950/50 backdrop-blur-sm">0{i + 1}</span>
+              <span className={`rounded-full bg-n950/60 px-3 py-1 backdrop-blur-md transition-opacity duration-500 ${open ? "opacity-100" : "opacity-0"}`}>{s.audience}</span>
             </div>
 
             {/* Collapsed: title (vertical on desktop) */}
@@ -146,11 +146,11 @@ export function ServicePanels({ items, images }: { items: Service[]; images: str
                 open ? "translate-y-0 opacity-100 delay-300" : "pointer-events-none translate-y-6 opacity-0"
               }`}
             >
-              <h3 className="max-w-lg text-4xl lg:text-5xl">{s.title}</h3>
-              <p className="mt-4 max-w-lg text-white/80">{s.body}</p>
+              <h3 className="max-w-lg text-4xl [text-shadow:0_2px_18px_rgb(11_21_48/0.6)] lg:text-5xl">{s.title}</h3>
+              <p className="mt-4 max-w-lg text-white/90">{s.body}</p>
               <ul className="mt-6 flex max-w-xl flex-wrap gap-2">
                 {s.points.slice(0, 3).map((p) => (
-                  <li key={p} className="rounded-full border border-white/25 px-3 py-1 text-sm text-white/90 backdrop-blur-sm">{p}</li>
+                  <li key={p} className="rounded-full border border-white/25 bg-n950/40 px-3 py-1 text-sm text-white backdrop-blur-sm">{p}</li>
                 ))}
               </ul>
               <div className="mt-8 flex flex-wrap items-center gap-5">

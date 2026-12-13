@@ -73,7 +73,7 @@ export function HeroVisual() {
       </motion.div>
 
       {/* Handwritten note */}
-      <p data-reveal className="hand absolute -top-12 right-4 z-10 rotate-[4deg] text-3xl text-gold sm:-right-2">
+      <p data-reveal className="aside absolute -top-12 right-4 z-10 text-2xl text-gold sm:-right-2">
         that&apos;s me!
         <svg className="ink-draw ml-1 inline h-10 w-12 align-top" viewBox="0 0 60 50" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden>
           <path d="M6 6 C 30 10, 44 22, 46 42" pathLength="1" />
@@ -254,7 +254,7 @@ export function ProgrammeSheet({ item, onClose }: { item: CatalogueItem | null; 
                 </button>
                 <p className="mt-2 text-sm text-[#a42a21]">{item.category}{item.format ? ` · ${item.format}` : ""}</p>
                 <h3 className="mt-2 text-3xl sm:text-4xl">{item.name}</h3>
-                <p className="hand mt-2 text-2xl text-[#9a6f22]">{item.tagline}</p>
+                <p className="aside mt-2 text-xl text-[#9a6f22]">{item.tagline}</p>
                 <p className="mt-4 text-n900/75">{item.summary}</p>
                 {item.includes && (
                   <ul className="mt-6 flex flex-wrap gap-2">
@@ -395,7 +395,7 @@ export function ProgrammeCoverflow() {
           >
             <p className="text-sm text-ink-soft">{active.category}{active.format ? ` · ${active.format}` : ""}</p>
             <h3 className="mt-1 text-3xl sm:text-4xl">{active.name}</h3>
-            <p className="hand mt-1 text-2xl text-gold">{active.tagline}</p>
+            <p className="aside mt-1 text-xl text-gold">{active.tagline}</p>
           </motion.div>
         </AnimatePresence>
 

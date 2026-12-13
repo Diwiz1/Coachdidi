@@ -93,7 +93,7 @@ export function ImpactBento() {
           className="group relative grid min-h-[24rem] overflow-hidden rounded-[2rem] bg-gradient-to-br from-n700 via-n800 to-n950 sm:col-span-2 lg:row-span-2 lg:grid-cols-[1fr_1.1fr]"
         >
           <div className="relative z-10 flex flex-col justify-between gap-8 p-7 lg:p-9">
-            <p className="hand text-2xl text-gold">my new book</p>
+            <p className="aside text-xl text-gold">my new book</p>
             <div>
               <h3 className="text-3xl leading-tight text-white sm:text-4xl">Diary of a Broken Woman</h3>
               <p className="mt-3 max-w-xs text-white/70">A guide to healing and reclaiming strength after life&apos;s deepest wounds.</p>
@@ -307,7 +307,7 @@ export function OnAirBlock() {
             <div className="flex flex-col p-7 lg:p-9">
               <p className="text-sm text-ink-soft">Unhushed Conversations · {ig.where}</p>
               <h3 className="mt-2 text-3xl leading-tight">Inferiority Complex and Women&apos;s Mental Health</h3>
-              <p className="hand mt-2 text-2xl text-gold">Who made you feel less?</p>
+              <p className="aside mt-2 text-xl text-gold">Who made you feel less?</p>
               <ul className="mt-5 space-y-2 text-sm text-ink-soft">
                 {["What an inferiority complex is", "How women develop it", "Its impact on mental health and relationships", "Practical ways to build self-worth and confidence"].map((t) => (
                   <li key={t} className="flex gap-2.5"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gold" aria-hidden />{t}</li>
@@ -382,7 +382,7 @@ export function BookSection() {
           <h2 data-reveal="mask" className="mt-5 text-5xl text-n900 sm:text-6xl">
             <span className="mask-line"><span>Diary of a <em className="!text-[#a42a21]">Broken Woman</em></span></span>
           </h2>
-          <p data-reveal className="hand mt-4 text-3xl text-[#9a6f22]">for the silent warriors</p>
+          <p data-reveal className="aside mt-4 text-2xl text-[#9a6f22]">for the silent warriors</p>
           <div data-reveal className="mt-6 space-y-4 text-lg leading-relaxed text-n900/75">
             <p>
               I wrote this book for the women who cry in silence, carry invisible wounds, and keep showing up even when everything inside them is falling apart. For the ones who need healing but haven&apos;t found their way to therapy, because therapy can feel distant, scary, or simply out of reach.
@@ -438,7 +438,7 @@ export function LatestArticles({ fadeFrom = tone.navy }: { fadeFrom?: string } =
       <div className={`${wrap} grid gap-14 lg:grid-cols-[1fr_1.6fr] lg:gap-20`}>
         <div className="lg:sticky lg:top-32 lg:self-start">
           <SectionHead label="My Mind and Me" title={<>From the <em>journal</em></>} intro="Honest writing on mindset, self-acceptance and women's mental health." />
-          <p data-reveal className="hand mt-6 rotate-[-2deg] text-3xl text-signal">fresh thinking, every month</p>
+          <p data-reveal className="aside mt-6 text-2xl text-signal">fresh thinking, every month</p>
           <div data-reveal className="mt-8 flex flex-wrap items-center gap-6">
             <Button href="/articles">All articles</Button>
             <TextLink href="/newsletter">Get the newsletter</TextLink>
@@ -489,7 +489,7 @@ export function BreatheTeaser() {
           <h2 data-reveal="mask" className="mt-5 text-4xl sm:text-5xl lg:text-6xl">
             <span className="mask-line"><span>BREATHE Emotional Wellness <em>Summit</em></span></span>
           </h2>
-          <p data-reveal className="hand mt-4 text-3xl text-gold">every November since 2022</p>
+          <p data-reveal className="aside mt-4 text-2xl text-gold">every November since 2022</p>
           <p data-reveal className="mt-6 max-w-xl text-lg text-ink-soft">
             The summit Coach Diddi convenes each year brings leaders, doctors, public servants and diplomats into one room to talk honestly about emotional wellness at work and in life. The 2026 edition, <span className="text-ink">Workplace Psychology</span>, has just concluded at Transcorp Hilton, Abuja.
           </p>
@@ -519,7 +519,7 @@ export function BreatheSection() {
           </div>
           <div className="order-1 lg:order-2">
             <p data-reveal className="eyebrow text-sun">BREATHE Emotional Wellness Summit</p>
-            <p data-reveal className="hand mt-4 text-3xl text-gold">just concluded!</p>
+            <p data-reveal className="aside mt-4 text-2xl text-gold">just concluded!</p>
             <h2 data-reveal="mask" className="mt-1 text-4xl sm:text-5xl lg:text-6xl">
               <span className="mask-line"><span>BREATHE 2026: <em>Workplace Psychology</em></span></span>
             </h2>
@@ -539,7 +539,7 @@ export function BreatheSection() {
         <div className="mt-24">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <h3 data-reveal className="text-3xl sm:text-4xl">The summit speakers</h3>
-            <p data-reveal className="hand text-2xl text-gold">nine voices, one room</p>
+            <p data-reveal className="aside text-xl text-gold">nine voices, one room</p>
           </div>
           <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {speakers2026.map((sp, i) => (
@@ -606,7 +606,7 @@ export function CoachingCards() {
             title={<>Coaching in your <em>pocket</em></>}
             intro="Beautiful card decks with prompts, reflections and exercises from Coach Diddi's sessions, for home, work and the classroom."
           />
-          <p data-reveal className="hand mt-5 rotate-[-2deg] text-3xl text-signal">pick a card, start a conversation</p>
+          <p data-reveal className="aside mt-5 text-2xl text-signal">pick a card, start a conversation</p>
           <ul data-reveal className="mt-8 space-y-3">
             {[
               `${decks.filter((d) => d.category !== "Book").length} decks for adults, parents, teachers and children`,
